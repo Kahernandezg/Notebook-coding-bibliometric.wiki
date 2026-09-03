@@ -1,6 +1,6 @@
 Welcome to the Notebook-coding-bibliometric wiki!
 
-`<iframe src="https://widgets.figshare.com/articles/33107114/embed?show_title=1" width="568" height="351" allowfullscreen frameborder="0"></iframe>`
+<iframe src="https://widgets.figshare.com/articles/33107114/embed?show_title=1" width="568" height="351" allowfullscreen frameborder="0"></iframe>
 
 [![untitled.png](https://i.postimg.cc/QdgxJ7V5/untitled.png)](https://postimg.cc/nXzJHC4c)
 
